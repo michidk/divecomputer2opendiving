@@ -1,0 +1,10 @@
+{
+  "name": "divecomputer2opendiving",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun server.js",
+    "assets": "sh scripts/fetch-wasm.sh",
+    "test": "bun test"
+  }
+}
